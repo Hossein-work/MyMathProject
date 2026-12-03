@@ -1,4 +1,4 @@
-﻿using MyMathProject;
+﻿using ConsoleManager;
 static class Program
 {
     static string[] functionList = 
@@ -12,8 +12,8 @@ static class Program
     };
     static void Main(string[] args)
     {
-        ConsoleManager.Welcome();
-        short input = ConsoleManager.FunctionList(functionList);
+        OutPutManager.Welcome();
+        short input = OutPutManager.FunctionList(functionList);
         switch (input)
         {
             case 1:

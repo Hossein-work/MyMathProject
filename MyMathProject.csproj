@@ -7,4 +7,14 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Reference Include="ConsoleManager">
+      <HintPath>..\..\ConsoleManager\ConsoleManager\bin\Debug\net10.0\ConsoleManager.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ExtendedNumerics.BigDecimal" Version="3004.0.0.317" />
+  </ItemGroup>
+
 </Project>
